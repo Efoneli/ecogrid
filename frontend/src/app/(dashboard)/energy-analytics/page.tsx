@@ -21,7 +21,7 @@ import { ConsumptionTrends } from
   "@/components/analytics/consumption-trends";
 
 import { EnergySourceChart } from
-  "@/components/analytics/energy-source-chart";
+  "@/features/analytics/energy-source-chart";
 
 import { SolarUtilization } from
   "@/components/analytics/solar-utilization";
