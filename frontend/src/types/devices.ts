@@ -50,3 +50,45 @@ export interface MeterFilters {
   status: DeviceStatus | "all";
   energySource: "all" | "solar" | "generator";
 }
+
+export interface MeterReading {
+  timestamp: string;
+  voltageV: number;
+  currentA: number;
+  powerFactor: number;
+  activePowerKw: number;
+  demandKw: number;
+  demandKwh: number;
+  consumptionKwh: number;
+  solarGenerationKwh: number;
+  solarUsedKwh: number;
+  gridEnergyKwh: number;
+  generatorEnergyKwh: number;
+  unmetDemandKwh: number;
+  temperatureC: number;
+  gridAvailable: boolean;
+  isAnomaly: boolean;
+}
+
+export interface MeterReadingsResponse {
+  deviceId: string;
+  dataSource: DeviceDataSource;
+  count: number;
+  data: MeterReading[];
+}
+
+export interface MeterEnergySummary {
+  totalDemandKwh: number;
+  totalConsumptionKwh: number;
+  totalSolarGenerationKwh: number;
+  totalSolarUsedKwh: number;
+  totalGridEnergyKwh: number;
+  totalGeneratorEnergyKwh: number;
+  totalUnmetDemandKwh: number;
+  peakDemandKw: number;
+  renewableShare: number | null;
+  energyReliability: number | null;
+  gridAvailability: number | null;
+  averageVoltage: number | null;
+  anomalyCount: number;
+}
