@@ -27,7 +27,7 @@ export const NAVIGATION_ITEMS = [
   },
   {
     label: "Energy Analytics",
-    href: "/analytics",
+    href: "/energy-analytics",
     icon: ChartNoAxesCombined,
   },
   {

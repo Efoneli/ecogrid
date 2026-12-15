@@ -1,17 +1,18 @@
 "use client";
 
 import { useQuery } from "@tanstack/react-query";
-
 import { api } from "@/lib/api";
-import type { DashboardPeriod } from "@/types/dashboard";
 
 import type {
+  AnalyticsPeriod,
   EnergySourcesResponse,
   BuildingTypesResponse,
+  EnergyTrendsResponse,
+AnalyticsSummaryResponse,
 } from "@/types/analytics";
 
 export function useEnergySources(
-  period: DashboardPeriod = "24h"
+  period: AnalyticsPeriod = "24h"
 ) {
   return useQuery({
     queryKey: ["analytics", "sources", period],
@@ -27,11 +28,14 @@ export function useEnergySources(
 
       return data;
     },
+
+    staleTime: 5 * 60 * 1000,
+    refetchOnWindowFocus: false,
   });
 }
 
 export function useBuildingTypes(
-  period: DashboardPeriod = "24h"
+  period: AnalyticsPeriod = "24h"
 ) {
   return useQuery({
     queryKey: ["analytics", "building-types", period],
@@ -47,5 +51,54 @@ export function useBuildingTypes(
 
       return data;
     },
+
+    staleTime: 5 * 60 * 1000,
+    refetchOnWindowFocus: false,
+  });
+}
+
+export function useEnergyTrends(
+  period: AnalyticsPeriod = "24h"
+) {
+  return useQuery({
+    queryKey: ["analytics", "trends", period],
+
+    queryFn: async () => {
+      const { data } =
+        await api.get<EnergyTrendsResponse>(
+          "/analytics/trends",
+          {
+            params: { period },
+          }
+        );
+
+      return data;
+    },
+
+    staleTime: 5 * 60 * 1000,
+    refetchOnWindowFocus: false,
+  });
+}
+
+export function useAnalyticsSummary(
+  period: AnalyticsPeriod = "24h"
+) {
+  return useQuery({
+    queryKey: ["analytics", "summary", period],
+
+    queryFn: async () => {
+      const { data } =
+        await api.get<AnalyticsSummaryResponse>(
+          "/dashboard/summary",
+          {
+            params: { period },
+          }
+        );
+
+      return data;
+    },
+
+    staleTime: 5 * 60 * 1000,
+    refetchOnWindowFocus: false,
   });
 }

@@ -4,65 +4,72 @@ import { useQuery } from "@tanstack/react-query";
 import { api } from "@/lib/api";
 
 import type {
-  MqttStatus,
-  TelemetryStats,
+  MqttStatusResponse,
+  TelemetryStatsResponse,
   LatestTelemetryResponse,
 } from "@/types/telemetry";
 
-const REFRESH_INTERVAL =
-  Number(
-    process.env.NEXT_PUBLIC_TELEMETRY_REFRESH_MS
-  ) || 5000;
+const REFRESH_INTERVAL = 5000;
 
-export function useMqttStatus() {
+export function useMqttStatus(autoRefresh = true) {
   return useQuery({
     queryKey: ["telemetry", "mqtt-status"],
 
     queryFn: async () => {
-      const { data } = await api.get<MqttStatus>(
+      const { data } = await api.get<MqttStatusResponse>(
         "/telemetry/mqtt/status"
       );
 
       return data;
     },
 
-    refetchInterval: REFRESH_INTERVAL,
-    staleTime: 0,
+    refetchInterval: autoRefresh
+      ? REFRESH_INTERVAL
+      : false,
+
+    refetchOnWindowFocus: autoRefresh,
+    refetchOnReconnect: autoRefresh,
   });
 }
 
-export function useTelemetryStats() {
+export function useTelemetryStats(autoRefresh = true) {
   return useQuery({
     queryKey: ["telemetry", "stats"],
 
     queryFn: async () => {
-      const { data } =
-        await api.get<TelemetryStats>(
-          "/telemetry/stats"
-        );
+      const { data } = await api.get<TelemetryStatsResponse>(
+        "/telemetry/stats"
+      );
 
       return data;
     },
 
-    refetchInterval: REFRESH_INTERVAL,
-    staleTime: 0,
+    refetchInterval: autoRefresh
+      ? REFRESH_INTERVAL
+      : false,
+
+    refetchOnWindowFocus: autoRefresh,
+    refetchOnReconnect: autoRefresh,
   });
 }
 
-export function useLatestTelemetry() {
+export function useLatestTelemetry(autoRefresh = true) {
   return useQuery({
     queryKey: ["telemetry", "latest"],
 
     queryFn: async () => {
-      const { data } =
-        await api.get<LatestTelemetryResponse>(
-          "/telemetry/latest"
-        );
+      const { data } = await api.get<LatestTelemetryResponse>(
+        "/telemetry/latest"
+      );
 
       return data;
     },
 
-    refetchInterval: REFRESH_INTERVAL,
-    staleTime: 0,
+    refetchInterval: autoRefresh
+      ? REFRESH_INTERVAL
+      : false,
+
+    refetchOnWindowFocus: autoRefresh,
+    refetchOnReconnect: autoRefresh,
   });
 }

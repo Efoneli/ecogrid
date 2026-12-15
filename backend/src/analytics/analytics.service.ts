@@ -275,4 +275,212 @@ export class AnalyticsService {
       }),
     };
   }
+
+  async getTrends(period: string = '24h') {
+  const configurations = {
+    '24h': {
+      hours: 24,
+      bucket: '15 minutes',
+    },
+    '7d': {
+      hours: 168,
+      bucket: '1 hour',
+    },
+    '30d': {
+      hours: 720,
+      bucket: '1 day',
+    },
+    '90d': {
+      hours: 2160,
+      bucket: '1 day',
+    },
+  } as const;
+
+  const selectedPeriod =
+    Object.prototype.hasOwnProperty.call(
+      configurations,
+      period,
+    )
+      ? (period as keyof typeof configurations)
+      : '24h';
+
+  const config = configurations[selectedPeriod];
+
+  const result = await this.database.db.execute(sql`
+    WITH bounds AS (
+      SELECT
+        MAX(timestamp) AS end_time
+      FROM energy_readings
+      WHERE data_source = 'historical_simulation'
+    ),
+
+    interval_readings AS (
+      SELECT
+        er.timestamp,
+
+        SUM(er.demand_kwh) AS demand_kwh,
+
+        SUM(er.consumption_kwh) AS consumption_kwh,
+
+        SUM(er.demand_kw) AS community_demand_kw,
+
+        SUM(er.solar_generation_kwh)
+          AS solar_generation_kwh,
+
+        SUM(er.solar_used_kwh) AS solar_used_kwh,
+
+        SUM(er.grid_energy_kwh) AS grid_energy_kwh,
+
+        SUM(er.generator_energy_kwh)
+          AS generator_energy_kwh,
+
+        SUM(er.unmet_demand_kwh)
+          AS unmet_demand_kwh,
+
+        COUNT(*) AS reading_count,
+
+        COUNT(*) FILTER (
+          WHERE er.grid_available = true
+        ) AS grid_available_count
+
+      FROM energy_readings er
+
+      CROSS JOIN bounds b
+
+      WHERE
+        er.data_source = 'historical_simulation'
+
+        AND er.timestamp >
+          b.end_time -
+          (${config.hours} * INTERVAL '1 hour')
+
+        AND er.timestamp <= b.end_time
+
+      GROUP BY er.timestamp
+    ),
+
+    aggregated AS (
+      SELECT
+        DATE_BIN(
+          CAST(${config.bucket} AS interval),
+          timestamp,
+          TIMESTAMPTZ '2026-09-01 00:00:00+01'
+        ) AS bucket_time,
+
+        SUM(demand_kwh) AS demand_kwh,
+
+        SUM(consumption_kwh) AS consumption_kwh,
+
+        MAX(community_demand_kw) AS peak_demand_kw,
+
+        SUM(solar_generation_kwh)
+          AS solar_generation_kwh,
+
+        SUM(solar_used_kwh) AS solar_used_kwh,
+
+        SUM(grid_energy_kwh) AS grid_energy_kwh,
+
+        SUM(generator_energy_kwh)
+          AS generator_energy_kwh,
+
+        SUM(unmet_demand_kwh) AS unmet_demand_kwh,
+
+        SUM(reading_count) AS reading_count,
+
+        SUM(grid_available_count)
+          AS grid_available_count
+
+      FROM interval_readings
+
+      GROUP BY bucket_time
+    )
+
+    SELECT
+      bucket_time AS "timestamp",
+
+      ROUND(demand_kwh::numeric, 2)
+        AS "demandKwh",
+
+      ROUND(consumption_kwh::numeric, 2)
+        AS "consumptionKwh",
+
+      ROUND(peak_demand_kw::numeric, 2)
+        AS "peakDemandKw",
+
+      ROUND(solar_generation_kwh::numeric, 2)
+        AS "solarGenerationKwh",
+
+      ROUND(solar_used_kwh::numeric, 2)
+        AS "solarUsedKwh",
+
+      ROUND(grid_energy_kwh::numeric, 2)
+        AS "gridEnergyKwh",
+
+      ROUND(generator_energy_kwh::numeric, 2)
+        AS "generatorEnergyKwh",
+
+      ROUND(unmet_demand_kwh::numeric, 2)
+        AS "unmetDemandKwh",
+
+      ROUND(
+        (
+          100.0 * grid_available_count /
+          NULLIF(reading_count, 0)
+        )::numeric,
+        2
+      ) AS "gridAvailability",
+
+      ROUND(
+        (
+          100.0 * consumption_kwh /
+          NULLIF(demand_kwh, 0)
+        )::numeric,
+        2
+      ) AS "energyReliability"
+
+    FROM aggregated
+
+    ORDER BY bucket_time ASC
+  `);
+
+  const data = result.rows.map((row) => ({
+    timestamp: row.timestamp,
+
+    demandKwh: Number(row.demandKwh),
+
+    consumptionKwh: Number(row.consumptionKwh),
+
+    peakDemandKw: Number(row.peakDemandKw),
+
+    solarGenerationKwh:
+      Number(row.solarGenerationKwh),
+
+    solarUsedKwh: Number(row.solarUsedKwh),
+
+    gridEnergyKwh: Number(row.gridEnergyKwh),
+
+    generatorEnergyKwh:
+      Number(row.generatorEnergyKwh),
+
+    unmetDemandKwh: Number(row.unmetDemandKwh),
+
+    gridAvailability:
+      row.gridAvailability === null
+        ? null
+        : Number(row.gridAvailability),
+
+    energyReliability:
+      row.energyReliability === null
+        ? null
+        : Number(row.energyReliability),
+  }));
+
+  return {
+    period: selectedPeriod,
+    aggregation: config.bucket,
+    dataSource: 'historical_simulation',
+    count: data.length,
+    data,
+  };
+}
 }

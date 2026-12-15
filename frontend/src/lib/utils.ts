@@ -6,13 +6,19 @@ export function cn(...inputs: ClassValue[]) {
 }
 
 export function formatNumber(
-  value: number,
+  value: number | string,
   decimals = 2
-) {
-  return new Intl.NumberFormat("en-NG", {
+): string {
+  const numericValue = Number(value);
+
+  if (!Number.isFinite(numericValue)) {
+    return "—";
+  }
+
+  return new Intl.NumberFormat("en-GB", {
     minimumFractionDigits: decimals,
     maximumFractionDigits: decimals,
-  }).format(value);
+  }).format(numericValue);
 }
 
 export function formatEnergy(value: number) {
@@ -27,7 +33,11 @@ export function formatPercentage(value: number) {
   return `${formatNumber(value)}%`;
 }
 
-export function formatTimestamp(value: string) {
+export function formatTimestamp(
+  value: string | null
+): string {
+  if (!value) return "—";
+
   const normalized = value
     .replace(" ", "T")
     .replace(/([+-]\d{2})$/, "$1:00");
@@ -35,12 +45,17 @@ export function formatTimestamp(value: string) {
   const date = new Date(normalized);
 
   if (Number.isNaN(date.getTime())) {
-    return "Unavailable";
+    return "Invalid timestamp";
   }
 
   return new Intl.DateTimeFormat("en-GB", {
     timeZone: "Africa/Lagos",
-    dateStyle: "medium",
-    timeStyle: "short",
+    day: "2-digit",
+    month: "short",
+    year: "numeric",
+    hour: "2-digit",
+    minute: "2-digit",
+    second: "2-digit",
+    hour12: false,
   }).format(date);
 }
