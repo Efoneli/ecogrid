@@ -1,0 +1,889 @@
+{
+  "summary": {
+    "model": "Random Forest",
+    "data_source": "historical_simulation",
+    "synthetic_data": true,
+    "generated_at": "2026-12-15T12:32:34.332688+00:00",
+    "forecast_strategy": "recursive_multi_step",
+    "forecast_horizon_hours": 24,
+    "sampling_interval_minutes": 15,
+    "prediction_count": 96,
+    "historical_data_end": "2026-11-29T23:45:00+01:00",
+    "forecast_start": "2026-11-30T00:00:00+01:00",
+    "forecast_end": "2026-11-30T23:45:00+01:00",
+    "total_predicted_demand_kwh": 1306.92,
+    "average_predicted_demand_kw": 54.46,
+    "peak_predicted_demand_kw": 78.2,
+    "peak_demand_timestamp": "2026-11-30T17:45:00+01:00",
+    "minimum_predicted_demand_kw": 18.75,
+    "minimum_demand_timestamp": "2026-11-30T00:15:00+01:00"
+  },
+  "historical": [
+    {
+      "timestamp": "2026-11-29T00:00:00+01:00",
+      "demand_kw": 17.8614
+    },
+    {
+      "timestamp": "2026-11-29T00:15:00+01:00",
+      "demand_kw": 19.0457
+    },
+    {
+      "timestamp": "2026-11-29T00:30:00+01:00",
+      "demand_kw": 17.9437
+    },
+    {
+      "timestamp": "2026-11-29T00:45:00+01:00",
+      "demand_kw": 17.6396
+    },
+    {
+      "timestamp": "2026-11-29T01:00:00+01:00",
+      "demand_kw": 18.2078
+    },
+    {
+      "timestamp": "2026-11-29T01:15:00+01:00",
+      "demand_kw": 18.0576
+    },
+    {
+      "timestamp": "2026-11-29T01:30:00+01:00",
+      "demand_kw": 18.5442
+    },
+    {
+      "timestamp": "2026-11-29T01:45:00+01:00",
+      "demand_kw": 18.29
+    },
+    {
+      "timestamp": "2026-11-29T02:00:00+01:00",
+      "demand_kw": 18.5607
+    },
+    {
+      "timestamp": "2026-11-29T02:15:00+01:00",
+      "demand_kw": 18.9674
+    },
+    {
+      "timestamp": "2026-11-29T02:30:00+01:00",
+      "demand_kw": 19.4118
+    },
+    {
+      "timestamp": "2026-11-29T02:45:00+01:00",
+      "demand_kw": 19.5819
+    },
+    {
+      "timestamp": "2026-11-29T03:00:00+01:00",
+      "demand_kw": 21.6655
+    },
+    {
+      "timestamp": "2026-11-29T03:15:00+01:00",
+      "demand_kw": 21.4605
+    },
+    {
+      "timestamp": "2026-11-29T03:30:00+01:00",
+      "demand_kw": 22.5539
+    },
+    {
+      "timestamp": "2026-11-29T03:45:00+01:00",
+      "demand_kw": 24.6356
+    },
+    {
+      "timestamp": "2026-11-29T04:00:00+01:00",
+      "demand_kw": 25.5028
+    },
+    {
+      "timestamp": "2026-11-29T04:15:00+01:00",
+      "demand_kw": 26.8592
+    },
+    {
+      "timestamp": "2026-11-29T04:30:00+01:00",
+      "demand_kw": 29.2597
+    },
+    {
+      "timestamp": "2026-11-29T04:45:00+01:00",
+      "demand_kw": 31.576
+    },
+    {
+      "timestamp": "2026-11-29T05:00:00+01:00",
+      "demand_kw": 33.8977
+    },
+    {
+      "timestamp": "2026-11-29T05:15:00+01:00",
+      "demand_kw": 39.8449
+    },
+    {
+      "timestamp": "2026-11-29T05:30:00+01:00",
+      "demand_kw": 39.8204
+    },
+    {
+      "timestamp": "2026-11-29T05:45:00+01:00",
+      "demand_kw": 40.8646
+    },
+    {
+      "timestamp": "2026-11-29T06:00:00+01:00",
+      "demand_kw": 44.1305
+    },
+    {
+      "timestamp": "2026-11-29T06:15:00+01:00",
+      "demand_kw": 45.1415
+    },
+    {
+      "timestamp": "2026-11-29T06:30:00+01:00",
+      "demand_kw": 46.4123
+    },
+    {
+      "timestamp": "2026-11-29T06:45:00+01:00",
+      "demand_kw": 47.5191
+    },
+    {
+      "timestamp": "2026-11-29T07:00:00+01:00",
+      "demand_kw": 51.9544
+    },
+    {
+      "timestamp": "2026-11-29T07:15:00+01:00",
+      "demand_kw": 49.7712
+    },
+    {
+      "timestamp": "2026-11-29T07:30:00+01:00",
+      "demand_kw": 49.2966
+    },
+    {
+      "timestamp": "2026-11-29T07:45:00+01:00",
+      "demand_kw": 48.5036
+    },
+    {
+      "timestamp": "2026-11-29T08:00:00+01:00",
+      "demand_kw": 48.2831
+    },
+    {
+      "timestamp": "2026-11-29T08:15:00+01:00",
+      "demand_kw": 45.5678
+    },
+    {
+      "timestamp": "2026-11-29T08:30:00+01:00",
+      "demand_kw": 44.5171
+    },
+    {
+      "timestamp": "2026-11-29T08:45:00+01:00",
+      "demand_kw": 43.3739
+    },
+    {
+      "timestamp": "2026-11-29T09:00:00+01:00",
+      "demand_kw": 40.4312
+    },
+    {
+      "timestamp": "2026-11-29T09:15:00+01:00",
+      "demand_kw": 39.0305
+    },
+    {
+      "timestamp": "2026-11-29T09:30:00+01:00",
+      "demand_kw": 37.4928
+    },
+    {
+      "timestamp": "2026-11-29T09:45:00+01:00",
+      "demand_kw": 36.3107
+    },
+    {
+      "timestamp": "2026-11-29T10:00:00+01:00",
+      "demand_kw": 35.9686
+    },
+    {
+      "timestamp": "2026-11-29T10:15:00+01:00",
+      "demand_kw": 34.7103
+    },
+    {
+      "timestamp": "2026-11-29T10:30:00+01:00",
+      "demand_kw": 34.359
+    },
+    {
+      "timestamp": "2026-11-29T10:45:00+01:00",
+      "demand_kw": 32.2832
+    },
+    {
+      "timestamp": "2026-11-29T11:00:00+01:00",
+      "demand_kw": 32.8136
+    },
+    {
+      "timestamp": "2026-11-29T11:15:00+01:00",
+      "demand_kw": 33.1399
+    },
+    {
+      "timestamp": "2026-11-29T11:30:00+01:00",
+      "demand_kw": 32.5869
+    },
+    {
+      "timestamp": "2026-11-29T11:45:00+01:00",
+      "demand_kw": 33.0446
+    },
+    {
+      "timestamp": "2026-11-29T12:00:00+01:00",
+      "demand_kw": 35.235
+    },
+    {
+      "timestamp": "2026-11-29T12:15:00+01:00",
+      "demand_kw": 34.256
+    },
+    {
+      "timestamp": "2026-11-29T12:30:00+01:00",
+      "demand_kw": 36.6941
+    },
+    {
+      "timestamp": "2026-11-29T12:45:00+01:00",
+      "demand_kw": 34.7955
+    },
+    {
+      "timestamp": "2026-11-29T13:00:00+01:00",
+      "demand_kw": 36.8964
+    },
+    {
+      "timestamp": "2026-11-29T13:15:00+01:00",
+      "demand_kw": 36.1552
+    },
+    {
+      "timestamp": "2026-11-29T13:30:00+01:00",
+      "demand_kw": 38.9401
+    },
+    {
+      "timestamp": "2026-11-29T13:45:00+01:00",
+      "demand_kw": 39.2939
+    },
+    {
+      "timestamp": "2026-11-29T14:00:00+01:00",
+      "demand_kw": 41.4948
+    },
+    {
+      "timestamp": "2026-11-29T14:15:00+01:00",
+      "demand_kw": 39.8888
+    },
+    {
+      "timestamp": "2026-11-29T14:30:00+01:00",
+      "demand_kw": 43.3573
+    },
+    {
+      "timestamp": "2026-11-29T14:45:00+01:00",
+      "demand_kw": 41.8614
+    },
+    {
+      "timestamp": "2026-11-29T15:00:00+01:00",
+      "demand_kw": 46.1865
+    },
+    {
+      "timestamp": "2026-11-29T15:15:00+01:00",
+      "demand_kw": 47.7788
+    },
+    {
+      "timestamp": "2026-11-29T15:30:00+01:00",
+      "demand_kw": 50.7292
+    },
+    {
+      "timestamp": "2026-11-29T15:45:00+01:00",
+      "demand_kw": 53.4085
+    },
+    {
+      "timestamp": "2026-11-29T16:00:00+01:00",
+      "demand_kw": 55.7907
+    },
+    {
+      "timestamp": "2026-11-29T16:15:00+01:00",
+      "demand_kw": 58.08
+    },
+    {
+      "timestamp": "2026-11-29T16:30:00+01:00",
+      "demand_kw": 58.082
+    },
+    {
+      "timestamp": "2026-11-29T16:45:00+01:00",
+      "demand_kw": 59.7908
+    },
+    {
+      "timestamp": "2026-11-29T17:00:00+01:00",
+      "demand_kw": 62.393
+    },
+    {
+      "timestamp": "2026-11-29T17:15:00+01:00",
+      "demand_kw": 65.9835
+    },
+    {
+      "timestamp": "2026-11-29T17:30:00+01:00",
+      "demand_kw": 66.2774
+    },
+    {
+      "timestamp": "2026-11-29T17:45:00+01:00",
+      "demand_kw": 67.3279
+    },
+    {
+      "timestamp": "2026-11-29T18:00:00+01:00",
+      "demand_kw": 68.2035
+    },
+    {
+      "timestamp": "2026-11-29T18:15:00+01:00",
+      "demand_kw": 69.0048
+    },
+    {
+      "timestamp": "2026-11-29T18:30:00+01:00",
+      "demand_kw": 66.518
+    },
+    {
+      "timestamp": "2026-11-29T18:45:00+01:00",
+      "demand_kw": 70.0983
+    },
+    {
+      "timestamp": "2026-11-29T19:00:00+01:00",
+      "demand_kw": 66.0161
+    },
+    {
+      "timestamp": "2026-11-29T19:15:00+01:00",
+      "demand_kw": 70.7272
+    },
+    {
+      "timestamp": "2026-11-29T19:30:00+01:00",
+      "demand_kw": 65.4403
+    },
+    {
+      "timestamp": "2026-11-29T19:45:00+01:00",
+      "demand_kw": 64.9389
+    },
+    {
+      "timestamp": "2026-11-29T20:00:00+01:00",
+      "demand_kw": 63.903
+    },
+    {
+      "timestamp": "2026-11-29T20:15:00+01:00",
+      "demand_kw": 61.7276
+    },
+    {
+      "timestamp": "2026-11-29T20:30:00+01:00",
+      "demand_kw": 57.6168
+    },
+    {
+      "timestamp": "2026-11-29T20:45:00+01:00",
+      "demand_kw": 55.2859
+    },
+    {
+      "timestamp": "2026-11-29T21:00:00+01:00",
+      "demand_kw": 51.9035
+    },
+    {
+      "timestamp": "2026-11-29T21:15:00+01:00",
+      "demand_kw": 50.389
+    },
+    {
+      "timestamp": "2026-11-29T21:30:00+01:00",
+      "demand_kw": 47.552
+    },
+    {
+      "timestamp": "2026-11-29T21:45:00+01:00",
+      "demand_kw": 44.4665
+    },
+    {
+      "timestamp": "2026-11-29T22:00:00+01:00",
+      "demand_kw": 40.7041
+    },
+    {
+      "timestamp": "2026-11-29T22:15:00+01:00",
+      "demand_kw": 38.0303
+    },
+    {
+      "timestamp": "2026-11-29T22:30:00+01:00",
+      "demand_kw": 34.5933
+    },
+    {
+      "timestamp": "2026-11-29T22:45:00+01:00",
+      "demand_kw": 33.5011
+    },
+    {
+      "timestamp": "2026-11-29T23:00:00+01:00",
+      "demand_kw": 30.8778
+    },
+    {
+      "timestamp": "2026-11-29T23:15:00+01:00",
+      "demand_kw": 28.7157
+    },
+    {
+      "timestamp": "2026-11-29T23:30:00+01:00",
+      "demand_kw": 26.7331
+    },
+    {
+      "timestamp": "2026-11-29T23:45:00+01:00",
+      "demand_kw": 24.9024
+    }
+  ],
+  "forecast": [
+    {
+      "timestamp": "2026-11-30T00:00:00+01:00",
+      "predicted_demand_kw": 18.9138,
+      "predicted_demand_kwh": 4.7285
+    },
+    {
+      "timestamp": "2026-11-30T00:15:00+01:00",
+      "predicted_demand_kw": 18.7482,
+      "predicted_demand_kwh": 4.6871
+    },
+    {
+      "timestamp": "2026-11-30T00:30:00+01:00",
+      "predicted_demand_kw": 18.7642,
+      "predicted_demand_kwh": 4.6911
+    },
+    {
+      "timestamp": "2026-11-30T00:45:00+01:00",
+      "predicted_demand_kw": 19.2709,
+      "predicted_demand_kwh": 4.8177
+    },
+    {
+      "timestamp": "2026-11-30T01:00:00+01:00",
+      "predicted_demand_kw": 19.1409,
+      "predicted_demand_kwh": 4.7852
+    },
+    {
+      "timestamp": "2026-11-30T01:15:00+01:00",
+      "predicted_demand_kw": 19.2054,
+      "predicted_demand_kwh": 4.8013
+    },
+    {
+      "timestamp": "2026-11-30T01:30:00+01:00",
+      "predicted_demand_kw": 19.2355,
+      "predicted_demand_kwh": 4.8089
+    },
+    {
+      "timestamp": "2026-11-30T01:45:00+01:00",
+      "predicted_demand_kw": 19.5753,
+      "predicted_demand_kwh": 4.8938
+    },
+    {
+      "timestamp": "2026-11-30T02:00:00+01:00",
+      "predicted_demand_kw": 19.6693,
+      "predicted_demand_kwh": 4.9173
+    },
+    {
+      "timestamp": "2026-11-30T02:15:00+01:00",
+      "predicted_demand_kw": 19.8835,
+      "predicted_demand_kwh": 4.9709
+    },
+    {
+      "timestamp": "2026-11-30T02:30:00+01:00",
+      "predicted_demand_kw": 20.4406,
+      "predicted_demand_kwh": 5.1102
+    },
+    {
+      "timestamp": "2026-11-30T02:45:00+01:00",
+      "predicted_demand_kw": 21.0043,
+      "predicted_demand_kwh": 5.2511
+    },
+    {
+      "timestamp": "2026-11-30T03:00:00+01:00",
+      "predicted_demand_kw": 22.246,
+      "predicted_demand_kwh": 5.5615
+    },
+    {
+      "timestamp": "2026-11-30T03:15:00+01:00",
+      "predicted_demand_kw": 23.0669,
+      "predicted_demand_kwh": 5.7667
+    },
+    {
+      "timestamp": "2026-11-30T03:30:00+01:00",
+      "predicted_demand_kw": 24.6279,
+      "predicted_demand_kwh": 6.157
+    },
+    {
+      "timestamp": "2026-11-30T03:45:00+01:00",
+      "predicted_demand_kw": 25.9399,
+      "predicted_demand_kwh": 6.485
+    },
+    {
+      "timestamp": "2026-11-30T04:00:00+01:00",
+      "predicted_demand_kw": 29.4037,
+      "predicted_demand_kwh": 7.3509
+    },
+    {
+      "timestamp": "2026-11-30T04:15:00+01:00",
+      "predicted_demand_kw": 29.5634,
+      "predicted_demand_kwh": 7.3909
+    },
+    {
+      "timestamp": "2026-11-30T04:30:00+01:00",
+      "predicted_demand_kw": 32.0654,
+      "predicted_demand_kwh": 8.0164
+    },
+    {
+      "timestamp": "2026-11-30T04:45:00+01:00",
+      "predicted_demand_kw": 34.9662,
+      "predicted_demand_kwh": 8.7415
+    },
+    {
+      "timestamp": "2026-11-30T05:00:00+01:00",
+      "predicted_demand_kw": 37.8759,
+      "predicted_demand_kwh": 9.469
+    },
+    {
+      "timestamp": "2026-11-30T05:15:00+01:00",
+      "predicted_demand_kw": 40.9548,
+      "predicted_demand_kwh": 10.2387
+    },
+    {
+      "timestamp": "2026-11-30T05:30:00+01:00",
+      "predicted_demand_kw": 43.9617,
+      "predicted_demand_kwh": 10.9904
+    },
+    {
+      "timestamp": "2026-11-30T05:45:00+01:00",
+      "predicted_demand_kw": 47.6253,
+      "predicted_demand_kwh": 11.9063
+    },
+    {
+      "timestamp": "2026-11-30T06:00:00+01:00",
+      "predicted_demand_kw": 49.6196,
+      "predicted_demand_kwh": 12.4049
+    },
+    {
+      "timestamp": "2026-11-30T06:15:00+01:00",
+      "predicted_demand_kw": 52.1811,
+      "predicted_demand_kwh": 13.0453
+    },
+    {
+      "timestamp": "2026-11-30T06:30:00+01:00",
+      "predicted_demand_kw": 55.3137,
+      "predicted_demand_kwh": 13.8284
+    },
+    {
+      "timestamp": "2026-11-30T06:45:00+01:00",
+      "predicted_demand_kw": 56.7437,
+      "predicted_demand_kwh": 14.1859
+    },
+    {
+      "timestamp": "2026-11-30T07:00:00+01:00",
+      "predicted_demand_kw": 58.5766,
+      "predicted_demand_kwh": 14.6441
+    },
+    {
+      "timestamp": "2026-11-30T07:15:00+01:00",
+      "predicted_demand_kw": 59.4561,
+      "predicted_demand_kwh": 14.864
+    },
+    {
+      "timestamp": "2026-11-30T07:30:00+01:00",
+      "predicted_demand_kw": 62.011,
+      "predicted_demand_kwh": 15.5028
+    },
+    {
+      "timestamp": "2026-11-30T07:45:00+01:00",
+      "predicted_demand_kw": 63.1376,
+      "predicted_demand_kwh": 15.7844
+    },
+    {
+      "timestamp": "2026-11-30T08:00:00+01:00",
+      "predicted_demand_kw": 62.7405,
+      "predicted_demand_kwh": 15.6851
+    },
+    {
+      "timestamp": "2026-11-30T08:15:00+01:00",
+      "predicted_demand_kw": 63.3653,
+      "predicted_demand_kwh": 15.8413
+    },
+    {
+      "timestamp": "2026-11-30T08:30:00+01:00",
+      "predicted_demand_kw": 63.9238,
+      "predicted_demand_kwh": 15.981
+    },
+    {
+      "timestamp": "2026-11-30T08:45:00+01:00",
+      "predicted_demand_kw": 63.7846,
+      "predicted_demand_kwh": 15.9462
+    },
+    {
+      "timestamp": "2026-11-30T09:00:00+01:00",
+      "predicted_demand_kw": 64.4055,
+      "predicted_demand_kwh": 16.1014
+    },
+    {
+      "timestamp": "2026-11-30T09:15:00+01:00",
+      "predicted_demand_kw": 63.7746,
+      "predicted_demand_kwh": 15.9437
+    },
+    {
+      "timestamp": "2026-11-30T09:30:00+01:00",
+      "predicted_demand_kw": 64.0307,
+      "predicted_demand_kwh": 16.0077
+    },
+    {
+      "timestamp": "2026-11-30T09:45:00+01:00",
+      "predicted_demand_kw": 64.2995,
+      "predicted_demand_kwh": 16.0749
+    },
+    {
+      "timestamp": "2026-11-30T10:00:00+01:00",
+      "predicted_demand_kw": 64.9098,
+      "predicted_demand_kwh": 16.2275
+    },
+    {
+      "timestamp": "2026-11-30T10:15:00+01:00",
+      "predicted_demand_kw": 65.1923,
+      "predicted_demand_kwh": 16.2981
+    },
+    {
+      "timestamp": "2026-11-30T10:30:00+01:00",
+      "predicted_demand_kw": 65.1099,
+      "predicted_demand_kwh": 16.2775
+    },
+    {
+      "timestamp": "2026-11-30T10:45:00+01:00",
+      "predicted_demand_kw": 66.3912,
+      "predicted_demand_kwh": 16.5978
+    },
+    {
+      "timestamp": "2026-11-30T11:00:00+01:00",
+      "predicted_demand_kw": 69.2404,
+      "predicted_demand_kwh": 17.3101
+    },
+    {
+      "timestamp": "2026-11-30T11:15:00+01:00",
+      "predicted_demand_kw": 69.2201,
+      "predicted_demand_kwh": 17.305
+    },
+    {
+      "timestamp": "2026-11-30T11:30:00+01:00",
+      "predicted_demand_kw": 70.2722,
+      "predicted_demand_kwh": 17.5681
+    },
+    {
+      "timestamp": "2026-11-30T11:45:00+01:00",
+      "predicted_demand_kw": 70.0663,
+      "predicted_demand_kwh": 17.5166
+    },
+    {
+      "timestamp": "2026-11-30T12:00:00+01:00",
+      "predicted_demand_kw": 73.5508,
+      "predicted_demand_kwh": 18.3877
+    },
+    {
+      "timestamp": "2026-11-30T12:15:00+01:00",
+      "predicted_demand_kw": 72.6369,
+      "predicted_demand_kwh": 18.1592
+    },
+    {
+      "timestamp": "2026-11-30T12:30:00+01:00",
+      "predicted_demand_kw": 72.843,
+      "predicted_demand_kwh": 18.2108
+    },
+    {
+      "timestamp": "2026-11-30T12:45:00+01:00",
+      "predicted_demand_kw": 72.7576,
+      "predicted_demand_kwh": 18.1894
+    },
+    {
+      "timestamp": "2026-11-30T13:00:00+01:00",
+      "predicted_demand_kw": 73.2406,
+      "predicted_demand_kwh": 18.3101
+    },
+    {
+      "timestamp": "2026-11-30T13:15:00+01:00",
+      "predicted_demand_kw": 73.18,
+      "predicted_demand_kwh": 18.295
+    },
+    {
+      "timestamp": "2026-11-30T13:30:00+01:00",
+      "predicted_demand_kw": 73.1772,
+      "predicted_demand_kwh": 18.2943
+    },
+    {
+      "timestamp": "2026-11-30T13:45:00+01:00",
+      "predicted_demand_kw": 72.9559,
+      "predicted_demand_kwh": 18.239
+    },
+    {
+      "timestamp": "2026-11-30T14:00:00+01:00",
+      "predicted_demand_kw": 72.888,
+      "predicted_demand_kwh": 18.222
+    },
+    {
+      "timestamp": "2026-11-30T14:15:00+01:00",
+      "predicted_demand_kw": 72.728,
+      "predicted_demand_kwh": 18.182
+    },
+    {
+      "timestamp": "2026-11-30T14:30:00+01:00",
+      "predicted_demand_kw": 72.6661,
+      "predicted_demand_kwh": 18.1665
+    },
+    {
+      "timestamp": "2026-11-30T14:45:00+01:00",
+      "predicted_demand_kw": 73.0483,
+      "predicted_demand_kwh": 18.2621
+    },
+    {
+      "timestamp": "2026-11-30T15:00:00+01:00",
+      "predicted_demand_kw": 72.9973,
+      "predicted_demand_kwh": 18.2493
+    },
+    {
+      "timestamp": "2026-11-30T15:15:00+01:00",
+      "predicted_demand_kw": 73.2581,
+      "predicted_demand_kwh": 18.3145
+    },
+    {
+      "timestamp": "2026-11-30T15:30:00+01:00",
+      "predicted_demand_kw": 73.3061,
+      "predicted_demand_kwh": 18.3265
+    },
+    {
+      "timestamp": "2026-11-30T15:45:00+01:00",
+      "predicted_demand_kw": 73.751,
+      "predicted_demand_kwh": 18.4378
+    },
+    {
+      "timestamp": "2026-11-30T16:00:00+01:00",
+      "predicted_demand_kw": 74.4173,
+      "predicted_demand_kwh": 18.6043
+    },
+    {
+      "timestamp": "2026-11-30T16:15:00+01:00",
+      "predicted_demand_kw": 75.1296,
+      "predicted_demand_kwh": 18.7824
+    },
+    {
+      "timestamp": "2026-11-30T16:30:00+01:00",
+      "predicted_demand_kw": 75.5445,
+      "predicted_demand_kwh": 18.8861
+    },
+    {
+      "timestamp": "2026-11-30T16:45:00+01:00",
+      "predicted_demand_kw": 77.0683,
+      "predicted_demand_kwh": 19.2671
+    },
+    {
+      "timestamp": "2026-11-30T17:00:00+01:00",
+      "predicted_demand_kw": 77.2335,
+      "predicted_demand_kwh": 19.3084
+    },
+    {
+      "timestamp": "2026-11-30T17:15:00+01:00",
+      "predicted_demand_kw": 76.9598,
+      "predicted_demand_kwh": 19.24
+    },
+    {
+      "timestamp": "2026-11-30T17:30:00+01:00",
+      "predicted_demand_kw": 77.4194,
+      "predicted_demand_kwh": 19.3549
+    },
+    {
+      "timestamp": "2026-11-30T17:45:00+01:00",
+      "predicted_demand_kw": 78.1968,
+      "predicted_demand_kwh": 19.5492
+    },
+    {
+      "timestamp": "2026-11-30T18:00:00+01:00",
+      "predicted_demand_kw": 78.1398,
+      "predicted_demand_kwh": 19.5349
+    },
+    {
+      "timestamp": "2026-11-30T18:15:00+01:00",
+      "predicted_demand_kw": 75.9977,
+      "predicted_demand_kwh": 18.9994
+    },
+    {
+      "timestamp": "2026-11-30T18:30:00+01:00",
+      "predicted_demand_kw": 74.4986,
+      "predicted_demand_kwh": 18.6246
+    },
+    {
+      "timestamp": "2026-11-30T18:45:00+01:00",
+      "predicted_demand_kw": 73.4613,
+      "predicted_demand_kwh": 18.3653
+    },
+    {
+      "timestamp": "2026-11-30T19:00:00+01:00",
+      "predicted_demand_kw": 71.651,
+      "predicted_demand_kwh": 17.9128
+    },
+    {
+      "timestamp": "2026-11-30T19:15:00+01:00",
+      "predicted_demand_kw": 70.1616,
+      "predicted_demand_kwh": 17.5404
+    },
+    {
+      "timestamp": "2026-11-30T19:30:00+01:00",
+      "predicted_demand_kw": 69.4642,
+      "predicted_demand_kwh": 17.366
+    },
+    {
+      "timestamp": "2026-11-30T19:45:00+01:00",
+      "predicted_demand_kw": 68.6503,
+      "predicted_demand_kwh": 17.1626
+    },
+    {
+      "timestamp": "2026-11-30T20:00:00+01:00",
+      "predicted_demand_kw": 67.0307,
+      "predicted_demand_kwh": 16.7577
+    },
+    {
+      "timestamp": "2026-11-30T20:15:00+01:00",
+      "predicted_demand_kw": 64.7607,
+      "predicted_demand_kwh": 16.1902
+    },
+    {
+      "timestamp": "2026-11-30T20:30:00+01:00",
+      "predicted_demand_kw": 61.814,
+      "predicted_demand_kwh": 15.4535
+    },
+    {
+      "timestamp": "2026-11-30T20:45:00+01:00",
+      "predicted_demand_kw": 58.0849,
+      "predicted_demand_kwh": 14.5212
+    },
+    {
+      "timestamp": "2026-11-30T21:00:00+01:00",
+      "predicted_demand_kw": 57.4229,
+      "predicted_demand_kwh": 14.3557
+    },
+    {
+      "timestamp": "2026-11-30T21:15:00+01:00",
+      "predicted_demand_kw": 52.676,
+      "predicted_demand_kwh": 13.169
+    },
+    {
+      "timestamp": "2026-11-30T21:30:00+01:00",
+      "predicted_demand_kw": 49.4326,
+      "predicted_demand_kwh": 12.3582
+    },
+    {
+      "timestamp": "2026-11-30T21:45:00+01:00",
+      "predicted_demand_kw": 46.1894,
+      "predicted_demand_kwh": 11.5474
+    },
+    {
+      "timestamp": "2026-11-30T22:00:00+01:00",
+      "predicted_demand_kw": 43.416,
+      "predicted_demand_kwh": 10.854
+    },
+    {
+      "timestamp": "2026-11-30T22:15:00+01:00",
+      "predicted_demand_kw": 39.7709,
+      "predicted_demand_kwh": 9.9427
+    },
+    {
+      "timestamp": "2026-11-30T22:30:00+01:00",
+      "predicted_demand_kw": 36.9993,
+      "predicted_demand_kwh": 9.2498
+    },
+    {
+      "timestamp": "2026-11-30T22:45:00+01:00",
+      "predicted_demand_kw": 34.5315,
+      "predicted_demand_kwh": 8.6329
+    },
+    {
+      "timestamp": "2026-11-30T23:00:00+01:00",
+      "predicted_demand_kw": 32.4905,
+      "predicted_demand_kwh": 8.1226
+    },
+    {
+      "timestamp": "2026-11-30T23:15:00+01:00",
+      "predicted_demand_kw": 30.0815,
+      "predicted_demand_kwh": 7.5204
+    },
+    {
+      "timestamp": "2026-11-30T23:30:00+01:00",
+      "predicted_demand_kw": 28.9755,
+      "predicted_demand_kwh": 7.2439
+    },
+    {
+      "timestamp": "2026-11-30T23:45:00+01:00",
+      "predicted_demand_kw": 27.1135,
+      "predicted_demand_kwh": 6.7784
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "experiment": "recursive_day_ahead_forecasting",
+  "data_source": "historical_simulation",
+  "synthetic_data": true,
+  "model": "Random Forest",
+  "forecast_horizon_hours": 24,
+  "sampling_interval_minutes": 15,
+  "forecast_steps": 96,
+  "evaluation_strategy": "non_overlapping_24_hour_backtesting",
+  "test_windows": 12,
+  "evaluated_predictions": 1152,
+  "test_start": "2026-11-17T13:00:00+01:00",
+  "models": {
+    "Persistence": {
+      "mae": 20.4876,
+      "rmse": 27.3759,
+      "mape": 67.8797,
+      "r2": -0.8728
+    },
+    "Seasonal Naive": {
+      "mae": 4.3223,
+      "rmse": 9.4082,
+      "mape": 9.1286,
+      "r2": 0.7788
+    },
+    "Random Forest": {
+      "mae": 0.973,
+      "rmse": 1.4834,
+      "mape": 1.863,
+      "r2": 0.9945
+    }
+  },
+  "horizon_metrics": {
+    "1h": {
+      "mae": 1.9292,
+      "rmse": 2.8077,
+      "mape": 2.8732,
+      "r2": 0.9677
+    },
+    "6h": {
+      "mae": 1.6162,
+      "rmse": 2.1766,
+      "mape": 2.3624,
+      "r2": 0.9598
+    },
+    "12h": {
+      "mae": 1.1849,
+      "rmse": 1.7333,
+      "mape": 2.0014,
+      "r2": 0.992
+    },
+    "24h": {
+      "mae": 0.973,
+      "rmse": 1.4834,
+      "mape": 1.863,
+      "r2": 0.9945
+    }
+  },
+  "rmse_improvement_over_seasonal_naive_pct": 84.23
+}

@@ -1,0 +1,67 @@
+{
+  "experiment": "community_demand_forecasting",
+  "data_source": "historical_simulation",
+  "synthetic_data": true,
+  "target": "demand_kw",
+  "target_unit": "kW",
+  "forecast_horizon_minutes": 15,
+  "evaluation_strategy": "rolling_one_step_ahead",
+  "selection_metric": "validation_rmse",
+  "random_seed": 42,
+  "dataset": {
+    "total": 7968,
+    "training": 5577,
+    "validation": 1195,
+    "testing": 1196,
+    "feature_count": 15
+  },
+  "models": {
+    "Persistence": {
+      "validation": {
+        "mae": 1.9782,
+        "rmse": 2.6116,
+        "mape": 4.4082,
+        "r2": 0.9823
+      },
+      "test": {
+        "mae": 1.9979,
+        "rmse": 2.6224,
+        "mape": 4.4392,
+        "r2": 0.9825
+      },
+      "training_time_seconds": 0
+    },
+    "Linear Regression": {
+      "validation": {
+        "mae": 1.2024,
+        "rmse": 1.7115,
+        "mape": 2.4533,
+        "r2": 0.9924
+      },
+      "test": {
+        "mae": 1.2032,
+        "rmse": 1.7735,
+        "mape": 2.4593,
+        "r2": 0.992
+      },
+      "training_time_seconds": 0.0285
+    },
+    "Random Forest": {
+      "validation": {
+        "mae": 0.9859,
+        "rmse": 1.4706,
+        "mape": 1.9078,
+        "r2": 0.9944
+      },
+      "test": {
+        "mae": 0.9949,
+        "rmse": 1.5128,
+        "mape": 1.9311,
+        "r2": 0.9942
+      },
+      "training_time_seconds": 8.2753
+    }
+  },
+  "best_model": "Random Forest",
+  "test_rmse_improvement_over_baseline_pct": 42.31
+}

@@ -1,0 +1,26 @@
+{
+  "data_source": "historical_simulation",
+  "synthetic_data": true,
+  "community_observations": 8640,
+  "total_demand_kwh": 109216.65,
+  "total_consumption_kwh": 107314.47,
+  "average_demand_kw": 50.56,
+  "peak_demand_kw": 93.49,
+  "peak_demand_timestamp": "2026-10-07T13:00:00+01:00",
+  "minimum_demand_kw": 17.19,
+  "average_peak_hour_wat": 17,
+  "average_lowest_hour_wat": 0,
+  "total_solar_generation_kwh": 15626.45,
+  "total_solar_used_kwh": 13693.6,
+  "renewable_share_pct": 12.76,
+  "solar_utilization_pct": 87.63,
+  "energy_reliability_pct": 98.26,
+  "grid_availability_pct": 81.69,
+  "total_unmet_demand_kwh": 1902.18,
+  "synthetic_anomaly_count": 1087,
+  "building_type_consumption_kwh": {
+    "business": 27310.33,
+    "household": 59687.91,
+    "school": 20316.24
+  }
+}

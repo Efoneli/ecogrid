@@ -1,0 +1,30 @@
+{
+  "target": "demand_kw",
+  "target_unit": "kW",
+  "data_source": "historical_simulation",
+  "synthetic_data": true,
+  "original_observations": 8640,
+  "usable_observations": 7968,
+  "removed_observations": 672,
+  "feature_count": 15,
+  "features": [
+    "hour",
+    "day_of_week",
+    "is_weekend",
+    "hour_sin",
+    "hour_cos",
+    "day_sin",
+    "day_cos",
+    "lag_1",
+    "lag_4",
+    "lag_96",
+    "lag_192",
+    "lag_672",
+    "rolling_mean_4",
+    "rolling_mean_96",
+    "rolling_std_96"
+  ],
+  "sampling_interval_minutes": 15,
+  "start_timestamp": "2026-09-08T00:00:00+01:00",
+  "end_timestamp": "2026-11-29T23:45:00+01:00"
+}

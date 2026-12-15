@@ -1,0 +1,23 @@
+{
+  "data_source": "historical_simulation",
+  "synthetic_data": true,
+  "total_readings": 207360,
+  "expected_readings": 207360,
+  "unique_devices": 24,
+  "unique_timestamps": 8640,
+  "missing_values": 0,
+  "duplicate_readings": 0,
+  "incomplete_intervals": 0,
+  "irregular_intervals": 0,
+  "negative_energy_values": 0,
+  "non_finite_values": 0,
+  "building_distribution": {
+    "household": 15,
+    "business": 5,
+    "school": 4
+  },
+  "start_date": "2026-09-01T00:00:00+01:00",
+  "end_date": "2026-11-29T23:45:00+01:00",
+  "synthetic_anomalies": 1087,
+  "validation_passed": true
+}

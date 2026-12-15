@@ -1,0 +1,19 @@
+{
+  "model": "Random Forest",
+  "data_source": "historical_simulation",
+  "synthetic_data": true,
+  "generated_at": "2026-12-15T12:32:34.332688+00:00",
+  "forecast_strategy": "recursive_multi_step",
+  "forecast_horizon_hours": 24,
+  "sampling_interval_minutes": 15,
+  "prediction_count": 96,
+  "historical_data_end": "2026-11-29T23:45:00+01:00",
+  "forecast_start": "2026-11-30T00:00:00+01:00",
+  "forecast_end": "2026-11-30T23:45:00+01:00",
+  "total_predicted_demand_kwh": 1306.92,
+  "average_predicted_demand_kw": 54.46,
+  "peak_predicted_demand_kw": 78.2,
+  "peak_demand_timestamp": "2026-11-30T17:45:00+01:00",
+  "minimum_predicted_demand_kw": 18.75,
+  "minimum_demand_timestamp": "2026-11-30T00:15:00+01:00"
+}
