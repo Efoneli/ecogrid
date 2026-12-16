@@ -1,0 +1,585 @@
+{
+  "data_source": "historical_simulation",
+  "synthetic_data": true,
+  "generated_at": "2026-12-16T08:28:07.019724+00:00",
+  "selected_model": "Contextual Isolation Forest",
+  "original_dataset_readings": 207360,
+  "total_readings": 191232,
+  "excluded_warmup_readings": 16128,
+  "analysis_start": "2026-09-08T00:00:00+01:00",
+  "analysis_end": "2026-11-29T23:45:00+01:00",
+  "total_injected_anomalies": 984,
+  "total_detected_anomalies": 586,
+  "detection_rate_pct": 0.3064,
+  "affected_devices": 24,
+  "threshold": 0.6082485138053775,
+  "severity_thresholds": {
+    "low": 0.6082485138053775,
+    "medium": 0.7027910260607808,
+    "high": 0.7797265832426363
+  },
+  "severity_distribution": {
+    "low": 300,
+    "medium": 194,
+    "high": 92
+  },
+  "anomaly_type_distribution": {
+    "Weekly demand deviation": 256,
+    "Daily demand deviation": 174,
+    "Sudden demand change": 73,
+    "Unexpected recent demand change": 63,
+    "Sudden power change": 17,
+    "Weekly power deviation": 2,
+    "Daily power deviation": 1
+  },
+  "building_type_distribution": {
+    "household": 419,
+    "business": 116,
+    "school": 51
+  },
+  "split_distribution": {
+    "train": 388,
+    "validation": 101,
+    "test": 97
+  },
+  "daily_trends": [
+    {
+      "date": "2026-09-08",
+      "readings": 2304,
+      "injected": 6,
+      "detected": 1
+    },
+    {
+      "date": "2026-09-09",
+      "readings": 2304,
+      "injected": 12,
+      "detected": 7
+    },
+    {
+      "date": "2026-09-10",
+      "readings": 2304,
+      "injected": 11,
+      "detected": 6
+    },
+    {
+      "date": "2026-09-11",
+      "readings": 2304,
+      "injected": 14,
+      "detected": 6
+    },
+    {
+      "date": "2026-09-12",
+      "readings": 2304,
+      "injected": 10,
+      "detected": 7
+    },
+    {
+      "date": "2026-09-13",
+      "readings": 2304,
+      "injected": 12,
+      "detected": 5
+    },
+    {
+      "date": "2026-09-14",
+      "readings": 2304,
+      "injected": 17,
+      "detected": 13
+    },
+    {
+      "date": "2026-09-15",
+      "readings": 2304,
+      "injected": 5,
+      "detected": 1
+    },
+    {
+      "date": "2026-09-16",
+      "readings": 2304,
+      "injected": 16,
+      "detected": 12
+    },
+    {
+      "date": "2026-09-17",
+      "readings": 2304,
+      "injected": 10,
+      "detected": 9
+    },
+    {
+      "date": "2026-09-18",
+      "readings": 2304,
+      "injected": 13,
+      "detected": 11
+    },
+    {
+      "date": "2026-09-19",
+      "readings": 2304,
+      "injected": 13,
+      "detected": 6
+    },
+    {
+      "date": "2026-09-20",
+      "readings": 2304,
+      "injected": 11,
+      "detected": 10
+    },
+    {
+      "date": "2026-09-21",
+      "readings": 2304,
+      "injected": 13,
+      "detected": 11
+    },
+    {
+      "date": "2026-09-22",
+      "readings": 2304,
+      "injected": 6,
+      "detected": 5
+    },
+    {
+      "date": "2026-09-23",
+      "readings": 2304,
+      "injected": 8,
+      "detected": 5
+    },
+    {
+      "date": "2026-09-24",
+      "readings": 2304,
+      "injected": 12,
+      "detected": 7
+    },
+    {
+      "date": "2026-09-25",
+      "readings": 2304,
+      "injected": 11,
+      "detected": 5
+    },
+    {
+      "date": "2026-09-26",
+      "readings": 2304,
+      "injected": 7,
+      "detected": 3
+    },
+    {
+      "date": "2026-09-27",
+      "readings": 2304,
+      "injected": 13,
+      "detected": 11
+    },
+    {
+      "date": "2026-09-28",
+      "readings": 2304,
+      "injected": 11,
+      "detected": 9
+    },
+    {
+      "date": "2026-09-29",
+      "readings": 2304,
+      "injected": 17,
+      "detected": 7
+    },
+    {
+      "date": "2026-09-30",
+      "readings": 2304,
+      "injected": 11,
+      "detected": 5
+    },
+    {
+      "date": "2026-10-01",
+      "readings": 2304,
+      "injected": 9,
+      "detected": 6
+    },
+    {
+      "date": "2026-10-02",
+      "readings": 2304,
+      "injected": 10,
+      "detected": 9
+    },
+    {
+      "date": "2026-10-03",
+      "readings": 2304,
+      "injected": 12,
+      "detected": 10
+    },
+    {
+      "date": "2026-10-04",
+      "readings": 2304,
+      "injected": 15,
+      "detected": 8
+    },
+    {
+      "date": "2026-10-05",
+      "readings": 2304,
+      "injected": 15,
+      "detected": 8
+    },
+    {
+      "date": "2026-10-06",
+      "readings": 2304,
+      "injected": 8,
+      "detected": 2
+    },
+    {
+      "date": "2026-10-07",
+      "readings": 2304,
+      "injected": 16,
+      "detected": 10
+    },
+    {
+      "date": "2026-10-08",
+      "readings": 2304,
+      "injected": 9,
+      "detected": 6
+    },
+    {
+      "date": "2026-10-09",
+      "readings": 2304,
+      "injected": 14,
+      "detected": 10
+    },
+    {
+      "date": "2026-10-10",
+      "readings": 2304,
+      "injected": 12,
+      "detected": 4
+    },
+    {
+      "date": "2026-10-11",
+      "readings": 2304,
+      "injected": 12,
+      "detected": 7
+    },
+    {
+      "date": "2026-10-12",
+      "readings": 2304,
+      "injected": 14,
+      "detected": 9
+    },
+    {
+      "date": "2026-10-13",
+      "readings": 2304,
+      "injected": 15,
+      "detected": 8
+    },
+    {
+      "date": "2026-10-14",
+      "readings": 2304,
+      "injected": 13,
+      "detected": 5
+    },
+    {
+      "date": "2026-10-15",
+      "readings": 2304,
+      "injected": 10,
+      "detected": 7
+    },
+    {
+      "date": "2026-10-16",
+      "readings": 2304,
+      "injected": 9,
+      "detected": 3
+    },
+    {
+      "date": "2026-10-17",
+      "readings": 2304,
+      "injected": 11,
+      "detected": 7
+    },
+    {
+      "date": "2026-10-18",
+      "readings": 2304,
+      "injected": 15,
+      "detected": 6
+    },
+    {
+      "date": "2026-10-19",
+      "readings": 2304,
+      "injected": 12,
+      "detected": 6
+    },
+    {
+      "date": "2026-10-20",
+      "readings": 2304,
+      "injected": 16,
+      "detected": 9
+    },
+    {
+      "date": "2026-10-21",
+      "readings": 2304,
+      "injected": 16,
+      "detected": 9
+    },
+    {
+      "date": "2026-10-22",
+      "readings": 2304,
+      "injected": 13,
+      "detected": 8
+    },
+    {
+      "date": "2026-10-23",
+      "readings": 2304,
+      "injected": 9,
+      "detected": 4
+    },
+    {
+      "date": "2026-10-24",
+      "readings": 2304,
+      "injected": 6,
+      "detected": 5
+    },
+    {
+      "date": "2026-10-25",
+      "readings": 2304,
+      "injected": 7,
+      "detected": 4
+    },
+    {
+      "date": "2026-10-26",
+      "readings": 2304,
+      "injected": 15,
+      "detected": 9
+    },
+    {
+      "date": "2026-10-27",
+      "readings": 2304,
+      "injected": 15,
+      "detected": 14
+    },
+    {
+      "date": "2026-10-28",
+      "readings": 2304,
+      "injected": 9,
+      "detected": 6
+    },
+    {
+      "date": "2026-10-29",
+      "readings": 2304,
+      "injected": 16,
+      "detected": 10
+    },
+    {
+      "date": "2026-10-30",
+      "readings": 2304,
+      "injected": 12,
+      "detected": 7
+    },
+    {
+      "date": "2026-10-31",
+      "readings": 2304,
+      "injected": 9,
+      "detected": 3
+    },
+    {
+      "date": "2026-11-01",
+      "readings": 2304,
+      "injected": 12,
+      "detected": 1
+    },
+    {
+      "date": "2026-11-02",
+      "readings": 2304,
+      "injected": 13,
+      "detected": 6
+    },
+    {
+      "date": "2026-11-03",
+      "readings": 2304,
+      "injected": 10,
+      "detected": 6
+    },
+    {
+      "date": "2026-11-04",
+      "readings": 2304,
+      "injected": 13,
+      "detected": 10
+    },
+    {
+      "date": "2026-11-05",
+      "readings": 2304,
+      "injected": 12,
+      "detected": 8
+    },
+    {
+      "date": "2026-11-06",
+      "readings": 2304,
+      "injected": 18,
+      "detected": 14
+    },
+    {
+      "date": "2026-11-07",
+      "readings": 2304,
+      "injected": 10,
+      "detected": 7
+    },
+    {
+      "date": "2026-11-08",
+      "readings": 2304,
+      "injected": 8,
+      "detected": 3
+    },
+    {
+      "date": "2026-11-09",
+      "readings": 2304,
+      "injected": 15,
+      "detected": 6
+    },
+    {
+      "date": "2026-11-10",
+      "readings": 2304,
+      "injected": 9,
+      "detected": 6
+    },
+    {
+      "date": "2026-11-11",
+      "readings": 2304,
+      "injected": 11,
+      "detected": 9
+    },
+    {
+      "date": "2026-11-12",
+      "readings": 2304,
+      "injected": 10,
+      "detected": 5
+    },
+    {
+      "date": "2026-11-13",
+      "readings": 2304,
+      "injected": 6,
+      "detected": 4
+    },
+    {
+      "date": "2026-11-14",
+      "readings": 2304,
+      "injected": 10,
+      "detected": 8
+    },
+    {
+      "date": "2026-11-15",
+      "readings": 2304,
+      "injected": 13,
+      "detected": 14
+    },
+    {
+      "date": "2026-11-16",
+      "readings": 2304,
+      "injected": 13,
+      "detected": 3
+    },
+    {
+      "date": "2026-11-17",
+      "readings": 2304,
+      "injected": 6,
+      "detected": 3
+    },
+    {
+      "date": "2026-11-18",
+      "readings": 2304,
+      "injected": 14,
+      "detected": 7
+    },
+    {
+      "date": "2026-11-19",
+      "readings": 2304,
+      "injected": 7,
+      "detected": 1
+    },
+    {
+      "date": "2026-11-20",
+      "readings": 2304,
+      "injected": 21,
+      "detected": 9
+    },
+    {
+      "date": "2026-11-21",
+      "readings": 2304,
+      "injected": 11,
+      "detected": 6
+    },
+    {
+      "date": "2026-11-22",
+      "readings": 2304,
+      "injected": 20,
+      "detected": 12
+    },
+    {
+      "date": "2026-11-23",
+      "readings": 2304,
+      "injected": 19,
+      "detected": 11
+    },
+    {
+      "date": "2026-11-24",
+      "readings": 2304,
+      "injected": 8,
+      "detected": 6
+    },
+    {
+      "date": "2026-11-25",
+      "readings": 2304,
+      "injected": 13,
+      "detected": 9
+    },
+    {
+      "date": "2026-11-26",
+      "readings": 2304,
+      "injected": 15,
+      "detected": 9
+    },
+    {
+      "date": "2026-11-27",
+      "readings": 2304,
+      "injected": 9,
+      "detected": 6
+    },
+    {
+      "date": "2026-11-28",
+      "readings": 2304,
+      "injected": 10,
+      "detected": 7
+    },
+    {
+      "date": "2026-11-29",
+      "readings": 2304,
+      "injected": 15,
+      "detected": 9
+    }
+  ],
+  "test_performance": {
+    "precision": 0.927835,
+    "recall": 0.526316,
+    "f1": 0.671642,
+    "false_positive_rate": 0.000226,
+    "average_precision": 0.728461,
+    "roc_auc": 0.988391,
+    "confusion_matrix": {
+      "true_negative": 30926,
+      "false_positive": 7,
+      "false_negative": 81,
+      "true_positive": 90
+    },
+    "detected_anomalies": 97
+  },
+  "validation_performance": {
+    "precision": 0.871287,
+    "recall": 0.567742,
+    "f1": 0.6875,
+    "false_positive_rate": 0.00042,
+    "average_precision": 0.722489,
+    "roc_auc": 0.988093,
+    "confusion_matrix": {
+      "true_negative": 30936,
+      "false_positive": 13,
+      "false_negative": 67,
+      "true_positive": 88
+    },
+    "detected_anomalies": 101
+  },
+  "limitations": [
+    "Synthetic smart meter measurements",
+    "First seven days excluded as warmup",
+    "Threshold calibrated using validation labels",
+    "Previously inspected test period reused",
+    "Severity represents relative anomaly scores",
+    "Categories are heuristic descriptions",
+    "Full-period detections include training data",
+    "Not a certified electrical fault detector"
+  ]
+}
