@@ -1,0 +1,38 @@
+{
+  "experiment": "weekly_seasonality_validation",
+  "data_source": "historical_simulation",
+  "synthetic_data": true,
+  "forecast_horizon_hours": 24,
+  "weekly_lag_intervals": 672,
+  "evaluated_predictions": 1152,
+  "test_windows": 12,
+  "weekly_demand_autocorrelation": 0.994923,
+  "models": {
+    "Persistence": {
+      "mae": 20.4876,
+      "rmse": 27.3759,
+      "mape": 67.8797,
+      "r2": -0.8728
+    },
+    "Daily Seasonal Naive": {
+      "mae": 4.3223,
+      "rmse": 9.4082,
+      "mape": 9.1286,
+      "r2": 0.7788
+    },
+    "Weekly Seasonal Naive": {
+      "mae": 1.2823,
+      "rmse": 1.9664,
+      "mape": 2.4565,
+      "r2": 0.9903
+    },
+    "Random Forest": {
+      "mae": 0.973,
+      "rmse": 1.4834,
+      "mape": 1.863,
+      "r2": 0.9945
+    }
+  },
+  "random_forest_rmse_improvement_over_weekly_naive_pct": 24.56,
+  "lowest_test_rmse_model": "Random Forest"
+}
