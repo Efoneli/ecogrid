@@ -24,7 +24,9 @@
     "db:migrate": "drizzle-kit migrate",
     "db:push": "drizzle-kit push",
     "db:studio": "drizzle-kit studio",
-    "db:seed": "node scripts/import-dataset.cjs"
+    "db:seed": "node scripts/import-dataset.cjs",
+        "db:import-forecasting": "node scripts/import-forecasting.cjs"
+
   },
   "dependencies": {
     "@nestjs/common": "^12.0.1",

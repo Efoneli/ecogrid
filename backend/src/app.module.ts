@@ -8,6 +8,7 @@ import { AnalyticsModule } from './analytics/analytics.module.js';
 import { BuildingsModule } from './buildings/buildings.module.js';
 import { DevicesModule } from './devices/devices.module.js';
 import { TelemetryModule } from './telemetry/telemetry.module.js';
+import { ForecastingModule } from './forecasting/forecasting.module.js';
 
 @Module({
   imports: [
@@ -17,6 +18,7 @@ import { TelemetryModule } from './telemetry/telemetry.module.js';
     BuildingsModule,
     DevicesModule,
     TelemetryModule,
+    ForecastingModule,
   ],
 
   controllers: [AppController],
