@@ -10,6 +10,7 @@ import { DevicesModule } from './devices/devices.module.js';
 import { TelemetryModule } from './telemetry/telemetry.module.js';
 import { ForecastingModule } from './forecasting/forecasting.module.js';
 import { AnomaliesModule } from './anomalies/anomalies.module.js';
+import { SustainabilityModule } from './sustainability/sustainability.module.js';
 
 @Module({
   imports: [
@@ -21,6 +22,7 @@ import { AnomaliesModule } from './anomalies/anomalies.module.js';
     TelemetryModule,
     ForecastingModule,
     AnomaliesModule,
+    SustainabilityModule,
   ],
 
   controllers: [AppController],
