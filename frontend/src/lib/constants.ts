@@ -7,6 +7,7 @@ import {
   TriangleAlert,
   Leaf,
   BookOpen,
+  ShieldAlert,
 } from "lucide-react";
 
 export const APP_NAME = "EcoGrid";
@@ -55,6 +56,11 @@ export const NAVIGATION_ITEMS = [
     href: "/research",
     icon: BookOpen,
   },
+  {
+  label: "Anomaly Detection",
+  href: "/anomalies",
+  icon: ShieldAlert,
+},
 ];
 
 export const ENERGY_COLORS = {

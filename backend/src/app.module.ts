@@ -9,6 +9,7 @@ import { BuildingsModule } from './buildings/buildings.module.js';
 import { DevicesModule } from './devices/devices.module.js';
 import { TelemetryModule } from './telemetry/telemetry.module.js';
 import { ForecastingModule } from './forecasting/forecasting.module.js';
+import { AnomaliesModule } from './anomalies/anomalies.module.js';
 
 @Module({
   imports: [
@@ -19,6 +20,7 @@ import { ForecastingModule } from './forecasting/forecasting.module.js';
     DevicesModule,
     TelemetryModule,
     ForecastingModule,
+    AnomaliesModule,
   ],
 
   controllers: [AppController],

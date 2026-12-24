@@ -1,7 +1,7 @@
 {
   "data_source": "historical_simulation",
   "synthetic_data": true,
-  "generated_at": "2026-12-16T08:28:07.019724+00:00",
+  "generated_at": "2026-12-16T08:51:20.538789+00:00",
   "selected_model": "Contextual Isolation Forest",
   "original_dataset_readings": 207360,
   "total_readings": 191232,

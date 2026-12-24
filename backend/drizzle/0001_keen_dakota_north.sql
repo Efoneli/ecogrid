@@ -1,0 +1,21 @@
+CREATE TABLE "anomaly_model_experiments" (
+	"id" bigserial PRIMARY KEY NOT NULL,
+	"model_name" varchar(100) NOT NULL,
+	"experiment_type" varchar(50) NOT NULL,
+	"selected" boolean DEFAULT false NOT NULL,
+	"precision" double precision NOT NULL,
+	"recall" double precision NOT NULL,
+	"f1_score" double precision NOT NULL,
+	"roc_auc" double precision,
+	"average_precision" double precision,
+	"false_positive_rate" double precision NOT NULL,
+	"validation_f1" double precision NOT NULL,
+	"true_positive" integer NOT NULL,
+	"true_negative" integer NOT NULL,
+	"false_positive" integer NOT NULL,
+	"false_negative" integer NOT NULL,
+	"threshold" double precision NOT NULL,
+	"training_time_seconds" double precision,
+	"parameters" jsonb,
+	"created_at" timestamp with time zone DEFAULT now() NOT NULL
+);

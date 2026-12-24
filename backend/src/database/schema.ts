@@ -236,3 +236,75 @@ export type NewEnergyReading = typeof energyReadings.$inferInsert;
 export type Device = typeof devices.$inferSelect;
 
 export type Building = typeof buildings.$inferSelect;
+
+
+export const anomalyModelExperiments = pgTable(
+  "anomaly_model_experiments",
+  {
+    id: bigserial("id", {
+      mode: "number",
+    }).primaryKey(),
+
+    modelName: varchar("model_name", {
+      length: 100,
+    }).notNull(),
+
+    experimentType: varchar("experiment_type", {
+      length: 50,
+    }).notNull(),
+
+    selected: boolean("selected")
+      .default(false)
+      .notNull(),
+
+    precision: doublePrecision("precision")
+      .notNull(),
+
+    recall: doublePrecision("recall")
+      .notNull(),
+
+    f1Score: doublePrecision("f1_score")
+      .notNull(),
+
+    rocAuc: doublePrecision("roc_auc"),
+
+    averagePrecision: doublePrecision(
+      "average_precision",
+    ),
+
+    falsePositiveRate: doublePrecision(
+      "false_positive_rate",
+    ).notNull(),
+
+    validationF1: doublePrecision(
+      "validation_f1",
+    ).notNull(),
+
+    truePositive: integer("true_positive")
+      .notNull(),
+
+    trueNegative: integer("true_negative")
+      .notNull(),
+
+    falsePositive: integer("false_positive")
+      .notNull(),
+
+    falseNegative: integer("false_negative")
+      .notNull(),
+
+    threshold: doublePrecision("threshold")
+      .notNull(),
+
+    trainingTimeSeconds: doublePrecision(
+      "training_time_seconds",
+    ),
+
+    parameters: jsonb("parameters"),
+
+    createdAt: timestamp("created_at", {
+      withTimezone: true,
+    })
+      .defaultNow()
+      .notNull(),
+  },
+);
