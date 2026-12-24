@@ -21,6 +21,8 @@ import {
   useDeviceReadings,
 } from "@/features/devices/use-devices";
 
+import { Suspense } from "react";
+
 import { MeterStatus } from "@/components/devices/meter-status";
 import { MeterElectricalMetrics } from "@/components/devices/meter-electrical-metrics";
 import { MeterConfiguration } from "@/components/devices/meter-configuration";
@@ -44,7 +46,7 @@ const buildingIcons = {
   business: Building2,
 };
 
-export default function MeterDetailsPage() {
+function MeterDetailsContent() {
   const { id } = useParams<{ id: string }>();
 
   const [source, setSource] =
@@ -304,5 +306,20 @@ export default function MeterDetailsPage() {
         EcoGrid Research Prototype · Individual Smart Meter Analytics
       </p>
     </div>
+  );
+}
+
+
+export default function MeterDetailsPage() {
+  return (
+    <Suspense
+      fallback={
+        <div className="flex min-h-[400px] items-center justify-center text-sm text-slate-500">
+          Loading smart meter details...
+        </div>
+      }
+    >
+      <MeterDetailsContent />
+    </Suspense>
   );
 }

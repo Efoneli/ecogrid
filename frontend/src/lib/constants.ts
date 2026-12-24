@@ -56,11 +56,6 @@ export const NAVIGATION_ITEMS = [
     href: "/research",
     icon: BookOpen,
   },
-  {
-  label: "Anomaly Detection",
-  href: "/anomalies",
-  icon: ShieldAlert,
-},
 ];
 
 export const ENERGY_COLORS = {
